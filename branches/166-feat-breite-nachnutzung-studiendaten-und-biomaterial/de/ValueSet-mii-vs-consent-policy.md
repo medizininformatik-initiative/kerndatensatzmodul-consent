@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-policy | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MiiConsentPolicyValueSet |
+| Active Stand: 2026-12-03 | *Maschinenlesbarer Name*:MiiConsentPolicyValueSet |
 | *Weitere Identifikatoren:*OID:2.16.840.1.113883.3.1937.777.24.11.36 (use: official, ) | |
 
  
@@ -70,7 +70,7 @@ Beispiel 2:
   "title" : "MII Consent: Policy ValueSet",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T13:12:49+00:00",
+  "date" : "2026-12-03T15:30:03+00:00",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

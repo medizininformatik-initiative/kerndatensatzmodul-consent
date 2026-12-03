@@ -5,6 +5,8 @@
 
 ## MII ImplementationGuide Resource
 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
+
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
 
 * [XML](../ImplementationGuide-mii-ig-consent.xml)

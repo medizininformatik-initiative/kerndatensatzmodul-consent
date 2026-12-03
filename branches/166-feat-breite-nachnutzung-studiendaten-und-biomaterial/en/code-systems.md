@@ -5,6 +5,8 @@
 
 ## Code Systems
 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
+
 ### CodeSystems
 
 This page describes the CodeSystems of the **Consent** module. The ValueSets built on top of them are described on the [ValueSets](value-sets.md) page.

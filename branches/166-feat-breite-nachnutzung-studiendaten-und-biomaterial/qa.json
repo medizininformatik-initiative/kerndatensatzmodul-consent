@@ -7,14 +7,14 @@
   "status" : "active",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.consent",
   "ig-ver" : "2027.0.0-ballot",
-  "date" : "Thu, 26 Nov, 2026 13:12:49 +0000",
-  "dateISO8601" : "2026-11-26T13:12:49+00:00",
-  "errs" : 76,
-  "warnings" : 147,
-  "hints" : 508,
+  "date" : "Thu, 03 Dec, 2026 15:30:03 +0000",
+  "dateISO8601" : "2026-12-03T15:30:03+00:00",
+  "errs" : 0,
+  "warnings" : 117,
+  "hints" : 567,
   "suppressed-hints" : 0,
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "5.0.0 (3)",
-  "maxMemory" : 2025235944
+  "maxMemory" : 2454187528
 }

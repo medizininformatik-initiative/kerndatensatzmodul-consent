@@ -18,6 +18,7 @@
 * [Profiles](profiles.md)
 * [Artifacts Summary](artifacts.md)
 * [Changelog](changes.md)
+* [](validate.md)
 * [Logical Models](logical-models.md)
 * [Versioning](version-history.md)
 

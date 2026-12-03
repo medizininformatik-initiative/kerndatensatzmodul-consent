@@ -18,6 +18,7 @@
 * [Profile](de/profiles.md)
 * [Artefaktübersicht](de/artifacts.md)
 * [Änderungshistorie](de/changes.md)
+* [](de/validate.md)
 * [Logische Modelle](de/logical-models.md)
 * [Versionierung](de/version-history.md)
 
