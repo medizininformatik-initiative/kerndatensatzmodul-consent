@@ -15,7 +15,7 @@ Status: draft
 | 2   | Policy | FDAT wissenschaftlich nutzen ohne EU DSGVO NIVEAU                                | 2.16.840.1.113883.3.1937.777.24.5.28.6      | 30         |            |
 | 1   | Modul  | Biomaterial lagern, nutzen                                                       | 2.16.840.1.113883.3.1937.777.24.5.28.7      |            |            |
 | 2   | Policy | BIOMAT lagern, verarbeiten                                                       | 2.16.840.1.113883.3.1937.777.24.5.28.8      | 30         |            |
-| 2   | Policy | (BIOMAT Eigentum übertragen)                                                     | 2.16.840.1.113883.3.1937.777.24.5.28.9      | 5/30?      |            |
+| 2   | Policy | BIOMAT Eigentum übertragen                                                       | 2.16.840.1.113883.3.1937.777.24.5.28.9      | 30         |            |
 | 2   | Policy | BIOMAT wissenschaftlich nutzen                                                   | 2.16.840.1.113883.3.1937.777.24.5.28.10     | 30         |            |
 | 2   | Policy | BIOMAT Analysedaten zusammenführen Dritte                                        | 2.16.840.1.113883.3.1937.777.24.5.28.11     | 30         |            |
 | 1   | Modul  | Biomaterial weitergeben ohne EU-DSGVO NIVEAU                                     | 2.16.840.1.113883.3.1937.777.24.5.28.12     |            |            |
